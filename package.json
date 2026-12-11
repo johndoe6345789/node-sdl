@@ -41,6 +41,6 @@
     "prebuild-install": "^6.1.2"
   },
   "devDependencies": {
-    "prebuild": "^10.0.1"
+    "prebuild": "^13.0.1"
   }
 }
